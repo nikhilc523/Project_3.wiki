@@ -63,9 +63,13 @@ The photos are passed on to the Google Vision API for processing, which generate
 **Photo Processing and Categorization:**
 
 The Google Vision API processes each photo and generates metadata like:
+
 Object detection (e.g., "black shirt").
+
 Landmark recognition (e.g., "Golden Gate Bridge").
+
 Text recognition (e.g., "building name").
+
 The metadata is stored in the Google Cloud Firestore database, where each photo is linked to its respective metadata for efficient retrieval.
 
 **Advanced Search Functionality:**
