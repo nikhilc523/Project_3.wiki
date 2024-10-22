@@ -51,10 +51,6 @@ The albums are dynamically generated and categorized using metadata such as the 
 Albums are easily accessible, allowing users to browse by month, trip, or event.
 Sentiment-based albums (e.g., “happy moments”) are created based on mood detection in the photos.
 
-**6. Photo Details Page:**
-
-When a user clicks on a photo, they can view detailed metadata associated with it, including objects detected, faces recognized, landmarks, and text (OCR results).
-Users can also tag friends, share the photo, or add it to custom albums.
 
 
 ## Data Flow and Architecture:
