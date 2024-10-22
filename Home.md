@@ -1,6 +1,6 @@
 Welcome to the Project_3 wiki!
 
-# Project Proposal: FotoNest:
+# FotoNest:
 
 The FotoNest is designed to help users manage and search through their photos efficiently. By leveraging modern technologies like NLP, Google Vision API, and Google Cloud Firestore, the system automatically categorizes, processes, and retrieves photos based on natural language queries, making it more user-friendly and intuitive than conventional photo management applications.
 
