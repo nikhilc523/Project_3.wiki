@@ -78,6 +78,8 @@ When users enter a search query (e.g., "Photos from last summer trip"), the syst
 The query is broken down into searchable components like time, location, and people.
 The system searches the Firestore database for matching metadata and retrieves relevant photos.
 
+![chatuml-diagram](https://github.com/user-attachments/assets/10dbf997-860f-48c2-9969-a0cf4d3cf9e5)
+
 **Dynamic Albums:**
 
 The application categorizes the user’s photos into dynamic albums based on various criteria:
