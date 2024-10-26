@@ -13,7 +13,7 @@ Dynamic Albums are created based on various criteria such as time, location, lan
 
 ### Advanced Search Functionality:
 
-Users can perform NLP-powered search queries such as "photos of myself playing with guitar in a black shirt," and the system will retrieve the appropriate photos based on metadata and facial recognition.
+Users can perform NLP-powered search queries such as "**photos of myself playing with guitar in a black shirt**," and the system will retrieve the appropriate photos based on metadata and facial recognition.
 The system also supports speech-to-text searches, allowing users to speak their queries, which will then be processed and converted into text for search results.
 
 ### Personalized Suggestions:
