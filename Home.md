@@ -25,7 +25,8 @@ Sentiment analysis can also be applied, allowing users to search for photos base
 
 <img width="577" alt="Screenshot 2024-10-26 at 1 34 31 AM" src="https://github.com/user-attachments/assets/c7ff9ddc-aeb7-446e-871d-c2c36ccba07a"> 
 
-<img width="525" alt="Screenshot 2024-10-26 at 1 38 41 AM" src="https://github.com/user-attachments/assets/fc53d392-b4b1-4d70-84ea-4a64dc945075">
+<img width="656" alt="Screenshot 2024-10-26 at 1 49 22 AM" src="https://github.com/user-attachments/assets/518665c2-1c8e-4b3d-a9a2-83f1c9699810">
+
 
 
 <img width="699" alt="Screenshot 2024-10-26 at 1 34 49 AM" src="https://github.com/user-attachments/assets/9c758d3a-48cc-41de-8ebd-fedbfce28a92">
