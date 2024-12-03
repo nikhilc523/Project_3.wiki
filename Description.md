@@ -130,13 +130,13 @@ Releases resources when the component is unmounted.
 
 ## Functions for Image and Data Handling:
 
-``getSelectedLables()`: Filters images based on provided labels.`
-``getDataFromPrompt()`: Fetches AI-generated content (e.g., witty text) from Google's Gemini API.`
-``getMeAllMatchingLables()`: Filters and returns images based on a search query by finding matching labels.`
-``getImageMetadata()`: Fetches image metadata from Firestore and organizes labels into lines for display.`
-``handleLogout()`: Logs out the user and disconnects from Facebook.`
-``uploadImage()`: Uploads images to Firebase Storage and returns the download URL.`
-``storeImagesToFirestore()`: Stores image metadata in Firestore after checking if the image already exists.`
-``processFacebookImage()`: Processes Facebook images, uploads them to Firebase, and stores metadata in Firestore.`
-``fetchFaceBookData()`: Fetches data from Facebook, handles login, and processes Facebook images.`
-``getAndSaveVisionApiResults()`: Processes and analyzes images using the Google Vision API.`
+* `getSelectedLables()`: Filters images based on provided labels.
+* `getDataFromPrompt()`: Fetches AI-generated content (e.g., witty text) from Google's Gemini API.
+* `getMeAllMatchingLables()`: Filters and returns images based on a search query by finding matching labels.
+* `getImageMetadata()`: Fetches image metadata from Firestore and organizes labels into lines for display.
+* `handleLogout()`: Logs out the user and disconnects from Facebook.
+* `uploadImage()`: Uploads images to Firebase Storage and returns the download URL.
+* `storeImagesToFirestore()`: Stores image metadata in Firestore after checking if the image already exists.
+* `processFacebookImage()`: Processes Facebook images, uploads them to Firebase, and stores metadata in Firestore.
+* `fetchFaceBookData()`: Fetches data from Facebook, handles login, and processes Facebook images.
+* `getAndSaveVisionApiResults()`: Processes and analyzes images using the Google Vision API.
