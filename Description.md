@@ -83,8 +83,8 @@ A string prompt ready for input into GPT.
 
 **Example Prompt Template:**
 
+Given the Vision API metadata, GPT would generate a witty message like this:
 
-You are an AI trained to generate witty, emotionally relevant messages based on visual content and metadata. For the given image and its associated metadata, craft a message that reflects the human emotion conveyed in the photo...
-Purpose of the File:
-Data Processing: Simplifies and structures complex API responses for easier use.
-GPT Integration: Provides a bridge between the Vision API's metadata and the AI model's creative capabilities, ensuring meaningful message generation.
+<img width="683" alt="Screenshot 2024-12-02 at 7 24 09 PM" src="https://github.com/user-attachments/assets/3e7bdff9-9e69-4732-8f43-0f44bd0ac6bd">
+
+**Output Message**: "Looks like the sun isn't the only thing shining today! Your friends bring the warmth and the laughs. Cheers to making memories that sparkle brighter than the beach waves!"
