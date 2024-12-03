@@ -1,7 +1,7 @@
 
 # Part 1: Setup of Google Firestore Database and Structure of Stored Data
 
-In your app, you are using Google Firestore as the database to store image metadata along with Vision API results. Firestore is a NoSQL document-based database that allows flexible and scalable data storage.
+In our app, we are using Google Firestore as the database to store image metadata along with Vision API results. Firestore is a NoSQL document-based database that allows flexible and scalable data storage.
 
 
 ## Firestore Collection: `imageMetadata`
