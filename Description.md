@@ -61,24 +61,43 @@ A structured object with the following key components:
 
 `{`
   `"textAnnotations": ["Best day ever!", "Vacation"],`
+
   `"faceAnnotations": [`
+
     `{`
+
       `"joyLikelihood": "VERY_LIKELY",`
+
       `"sorrowLikelihood": "UNLIKELY",`
+
       `"angerLikelihood": "UNLIKELY",`
+
       `"surpriseLikelihood": "POSSIBLE",`
+
       `"blurredLikelihood": "UNLIKELY",`
+
       `"headwearLikelihood": "UNKNOWN"`
+
     `}`
+
   `],`
+
   `"labelAnnotations": ["beach", "sunlight", "group of people"],`
+
   `"safeSearchAnnotation": {`
+
     `"adult": "VERY_UNLIKELY",`
+
     `"spoof": "UNLIKELY",`
+
     `"medical": "UNLIKELY",`
+
     `"violence": "VERY_UNLIKELY",`
+
     `"racy": "VERY_UNLIKELY"`
+
   `}`
+
 `}`
 
 
