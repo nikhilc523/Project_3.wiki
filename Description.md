@@ -88,3 +88,28 @@ Given the Vision API metadata, GPT would generate a witty message like this:
 <img width="683" alt="Screenshot 2024-12-02 at 7 24 09 PM" src="https://github.com/user-attachments/assets/3e7bdff9-9e69-4732-8f43-0f44bd0ac6bd">
 
 **Output Message**: "Looks like the sun isn't the only thing shining today! Your friends bring the warmth and the laughs. Cheers to making memories that sparkle brighter than the beach waves!"
+
+
+
+# File: SpeechToText.js
+
+## Purpose:
+
+This React component records audio using the user's microphone and converts it to text using the Google Speech-to-Text API.
+
+## Key Features:
+
+*** Recording**: Initiates and stops audio recording using MediaRecorder.
+* * Audio Conversion: Converts the recorded audio to base64 format.
+* * API Integration: Sends the audio to Google Speech-to-Text API for transcription.
+* * State Management: Handles states for recording status and transcription text.
+* * UI: Displays a dynamic UI (microphone icon and ripple effect) based on recording status.
+
+## Usage:
+
+The component receives a setText callback prop to pass the transcribed text back to the parent component.
+
+## Cleanup:
+
+Releases resources when the component is unmounted.
+
