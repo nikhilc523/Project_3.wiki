@@ -38,16 +38,18 @@ In our app, we are using Google Firestore as the database to store image metadat
 
 In your app, data is added when Vision API results are fetched and stored in Firestore. This happens when the getAndSaveVisionApiResults function is executed.
 
-*** Querying Image Metadata**: The function first retrieves metadata of all images, processes each one, and then sends requests to the Vision API to fetch labels, text annotations, etc.
+* ** Querying Image Metadata**: The function first retrieves metadata of all images, processes each one, and then sends requests to the Vision API to fetch labels, text annotations, etc.
 
 * **Saving Results in Firestore**: After the Vision API results are retrieved, the data is stored in Firestore by using the setDoc function. This function saves or updates the document with the fetched Vision API results, labels, and other metadata. The merge: true option ensures that only the new data is merged with the existing document, without overwriting the entire document.
 
 
 `await setDoc(userRef, {
+
   ...data,
   visionApiResults: visionApiResults,
   gotVisionApiResults: true,
   imageLables: imageLables,
   textAnnotations: textAnnotations,
+
 }, { merge: true });
 `
