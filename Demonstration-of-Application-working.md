@@ -31,14 +31,14 @@ The axios.post method is used to send a POST request to the Google Vision API en
 
 The request payload (data being sent in the axios.post) contains the image URL (imageUrl) and specifies the features to be analyzed by the Vision API, including:
 
-`LABEL_DETECTION: Detects labels or objects in the image.`
-`TEXT_DETECTION: Detects text within the image.`
-`FACE_DETECTION: Detects faces within the image.`
-`LANDMARK_DETECTION: Detects landmarks or famous structures.`
-`LOGO_DETECTION: Detects logos in the image.`
-`SAFE_SEARCH_DETECTION: Detects potentially unsafe or inappropriate content (e.g., adult content).`
-`IMAGE_PROPERTIES: Returns image properties such as color distribution.`
-`CROP_HINTS: Suggests crop areas within the image to improve focus on important content.`
+* `LABEL_DETECTION: Detects labels or objects in the image.`
+* `TEXT_DETECTION: Detects text within the image.`
+* `FACE_DETECTION: Detects faces within the image.`
+* `LANDMARK_DETECTION: Detects landmarks or famous structures.`
+* `LOGO_DETECTION: Detects logos in the image.`
+* `SAFE_SEARCH_DETECTION: Detects potentially unsafe or inappropriate content (e.g., adult content).`
+* `IMAGE_PROPERTIES: Returns image properties such as color distribution.`
+* `CROP_HINTS: Suggests crop areas within the image to improve focus on important content.`
 
 ### Handling Vision API Response:
 
@@ -54,9 +54,9 @@ The request payload (data being sent in the axios.post) contains the image URL (
 
 Processing Image Labels:
 
-`After storing the results, the `processLables` function is called. This function queries all documents in the `imageMetadata` collection for a specific userId and processes each image’s label annotations (labelAnnotations).`
+* After storing the results, the `processLables` function is called. This function queries all documents in the `imageMetadata` collection for a specific userId and processes each image’s label annotations (labelAnnotations).
 
-`It extracts the descriptions from the label annotations (e.g., "cat", "dog", "beach") and updates each Firestore document with the processed labels.`
+* It extracts the descriptions from the label annotations (e.g., "cat", "dog", "beach") and updates each Firestore document with the processed labels.
 
 ### How the Vision API Is Used:
 
