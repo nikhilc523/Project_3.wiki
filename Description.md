@@ -61,9 +61,7 @@ A structured object with the following key components:
 
 `{`
   `"textAnnotations": ["Best day ever!", "Vacation"],`
-
   `"faceAnnotations": [`
-
     `{`
 
       `"joyLikelihood": "VERY_LIKELY",`
@@ -79,11 +77,9 @@ A structured object with the following key components:
       `"headwearLikelihood": "UNKNOWN"`
 
     `}`
-
   `],`
 
   `"labelAnnotations": ["beach", "sunlight", "group of people"],`
-
   `"safeSearchAnnotation": {`
 
     `"adult": "VERY_UNLIKELY",`
@@ -97,7 +93,6 @@ A structured object with the following key components:
     `"racy": "VERY_UNLIKELY"`
 
   `}`
-
 `}`
 
 
