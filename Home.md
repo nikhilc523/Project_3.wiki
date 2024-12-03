@@ -15,6 +15,12 @@ Dynamic Albums are created based on various criteria such as time, location, lan
 
 Users can perform search queries such as "photos of myself playing with guitar in a black shirt," and the system will retrieve the appropriate photos based on metadata and facial recognition. The system also supports speech-to-text searches, allowing users to speak their queries, which will then be processed and converted into text for search results. We used the OpenAI API to filter photos based on the text provided.
 
+### Witty Text Generation
+
+Using the OpenAI API, we generate witty text based on the Vision API metadata. The process begins by calling extractImportantData to process the raw data, and then constructs a detailed GPT prompt to ensure high-quality generated messages. The system also includes user instructions to ignore non-meaningful text or data anomalies.
+
+Example Output Message: "Looks like the sun isn't the only thing shining today! Your friends bring the warmth and the laughs. Cheers to making memories that sparkle brighter than the beach waves!"
+
 ### Personalized Suggestions:
 
 The app learns from user interactions and preferences over time, offering personalized album suggestions based on frequently viewed photos, trips, or events.
