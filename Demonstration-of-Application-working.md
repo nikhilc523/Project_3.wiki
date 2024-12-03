@@ -21,6 +21,10 @@ The `getAndSaveVisionApiResults` function begins by logging the start of the Vis
 
 ### Making the Vision API Call:
 
+<img width="1035" alt="Screenshot 2024-12-02 at 8 29 16 PM" src="https://github.com/user-attachments/assets/97dffb3d-fdaf-4882-b697-ed19d68e7b92">
+
+
+
 **API Key:** The apiKey is retrieved from the environment variable `REACT_APP_GOOGLE_VISION_API_KEY`. This key is used for authentication when calling the Google Vision API.
 
 **Axios Request:**
@@ -80,3 +84,18 @@ Processing Image Labels:
 
 * Error Handling for API Call: If an error occurs while fetching results from the Vision API, it is caught in the catch block, and an error message is logged.
 * Error Handling for Firestore Update: Similarly, if there's an error while updating Firestore with the Vision API results, it is caught and logged.
+
+
+## Screenshots of results returned by visionAPI
+
+<img width="808" alt="Screenshot 2024-12-02 at 8 32 08 PM" src="https://github.com/user-attachments/assets/1106d399-b2ab-4414-9b99-d2e80c6b9758">
+<img width="808" alt="Screenshot 2024-12-02 at 8 32 22 PM" src="https://github.com/user-attachments/assets/7db4e6fb-9c28-4e1a-91b8-f95083b0786f">
+
+<img width="808" alt="Screenshot 2024-12-02 at 8 32 33 PM" src="https://github.com/user-attachments/assets/7d0e04b6-45cf-49f7-945c-a05809c91082">
+
+<img width="818" alt="Screenshot 2024-12-02 at 8 32 45 PM" src="https://github.com/user-attachments/assets/28913c21-eff7-406e-a085-30ee7d4fc616">
+
+<img width="1428" alt="Screenshot 2024-12-02 at 8 33 00 PM" src="https://github.com/user-attachments/assets/06ebb9ff-63e6-4485-a59b-2d5d29f09181">
+
+
+
