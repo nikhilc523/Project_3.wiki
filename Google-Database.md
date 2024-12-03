@@ -21,3 +21,15 @@ In our app, we are using Google Firestore as the database to store image metadat
 * `textAnnotations`: An array of text annotations detected in the image (array).
 * `userId`: The user ID associated with the image (string).
 * `visionApiResults`: A map containing the complete Vision API results, including details like labelAnnotations, textAnnotations, faceAnnotations, and more (map).
+
+
+### Example of stored document
+
+<img width="688" alt="Screenshot 2024-12-02 at 8 54 08 PM" src="https://github.com/user-attachments/assets/a4f745a4-89f8-4e65-a759-4e0f4cd49619">
+
+<img width="1297" alt="Screenshot 2024-12-02 at 8 55 03 PM" src="https://github.com/user-attachments/assets/669af87b-75fa-4610-83d2-b341ea75b285">
+<img width="1333" alt="Screenshot 2024-12-02 at 8 55 16 PM" src="https://github.com/user-attachments/assets/3f25cf1b-82da-47e6-b523-b5be89b74290">
+<img width="1285" alt="Screenshot 2024-12-02 at 8 55 26 PM" src="https://github.com/user-attachments/assets/0af716d0-4bf6-4b9c-88c8-c1c4cca3d3c4">
+
+
+
