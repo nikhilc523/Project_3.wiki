@@ -1,4 +1,12 @@
 
+## Each user results/ contributions
+
+<img width="1439" alt="Screenshot 2024-12-03 at 2 51 10 AM" src="https://github.com/user-attachments/assets/83fccea7-afa1-44ea-b185-2a2af9e053fe">
+<img width="1435" alt="Screenshot 2024-12-03 at 2 50 54 AM" src="https://github.com/user-attachments/assets/553d3f48-5fa2-4319-a3af-6d23227d2d6a">
+
+
+
+
 ## Change in output after adding a new photo to the facebook account
 
 
