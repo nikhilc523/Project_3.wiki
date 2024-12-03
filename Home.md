@@ -2,7 +2,7 @@ Welcome to the Project_3 wiki!
 
 # FotoNest:
 
-The FotoNest is designed to help users manage and search through their photos efficiently. By leveraging modern technologies like NLP, Google Vision API, and Google Cloud Firestore, the system automatically categorizes, processes, and retrieves photos based on natural language queries, making it more user-friendly and intuitive than conventional photo management applications.
+The FotoNest is designed to help users manage and search through their photos efficiently. By using  modern technologies like NLP, Google Vision API, Google Gemini API, Open AI and Google Cloud Firestore, the system automatically categorizes, processes, generate witty texts  and retrieves photos based on natural language queries, making it more user-friendly and intuitive than conventional photo management applications.
 
 ## Key Features:
 
@@ -13,8 +13,7 @@ Dynamic Albums are created based on various criteria such as time, location, lan
 
 ### Advanced Search Functionality:
 
-Users can perform NLP-powered search queries such as "**photos of myself playing with guitar in a black shirt**," and the system will retrieve the appropriate photos based on metadata and facial recognition.
-The system also supports speech-to-text searches, allowing users to speak their queries, which will then be processed and converted into text for search results.
+Users can perform search queries such as "photos of myself playing with guitar in a black shirt," and the system will retrieve the appropriate photos based on metadata and facial recognition. The system also supports speech-to-text searches, allowing users to speak their queries, which will then be processed and converted into text for search results. We used the OpenAI API to filter photos based on the text provided.
 
 ### Personalized Suggestions:
 
