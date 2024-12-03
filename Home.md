@@ -15,6 +15,14 @@ Dynamic Albums are created based on various criteria such as time, location, lan
 
 Users can perform search queries such as "photos of myself playing with guitar in a black shirt," and the system will retrieve the appropriate photos based on metadata and facial recognition. The system also supports speech-to-text searches, allowing users to speak their queries, which will then be processed and converted into text for search results. We used the Google Gemini API to filter photos based on the text provided.
 
+### Face Detection
+
+This feature allows you to filter photos based on the name of the person detected in them. Here’s how it works:
+
+* **First Time Naming a Face**: When a face is detected in a photo for the first time, you can manually assign a name to that face.
+* **Automatic Segregation**: After the initial naming, the system will automatically recognize and segregate photos based on the identified faces. Each time that face appears in a photo, the system will automatically associate it with the previously assigned name.
+
+
 ### Witty Text Generation
 
 Using the OpenAI API, we generate witty text based on the Vision API metadata. The process begins by calling extractImportantData to process the raw data, and then constructs a detailed GPT prompt to ensure high-quality generated messages. The system also includes user instructions to ignore non-meaningful text or data anomalies.
