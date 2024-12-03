@@ -99,11 +99,11 @@ This React component records audio using the user's microphone and converts it t
 
 ## Key Features:
 
-*** Recording**: Initiates and stops audio recording using MediaRecorder.
-* * Audio Conversion: Converts the recorded audio to base64 format.
-* * API Integration: Sends the audio to Google Speech-to-Text API for transcription.
-* * State Management: Handles states for recording status and transcription text.
-* * UI: Displays a dynamic UI (microphone icon and ripple effect) based on recording status.
+* **Recording**: Initiates and stops audio recording using MediaRecorder.
+* **Audio Conversion**: Converts the recorded audio to base64 format.
+* **API Integration**: Sends the audio to Google Speech-to-Text API for transcription.
+* **State Management**: Handles states for recording status and transcription text.
+* **UI**: Displays a dynamic UI (microphone icon and ripple effect) based on recording status.
 
 ## Usage:
 
