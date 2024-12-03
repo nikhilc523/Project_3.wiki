@@ -42,14 +42,33 @@ In your app, data is added when Vision API results are fetched and stored in Fir
 
 * **Saving Results in Firestore**: After the Vision API results are retrieved, the data is stored in Firestore by using the setDoc function. This function saves or updates the document with the fetched Vision API results, labels, and other metadata. The merge: true option ensures that only the new data is merged with the existing document, without overwriting the entire document.
 
+<img width="679" alt="Screenshot 2024-12-02 at 8 58 57 PM" src="https://github.com/user-attachments/assets/2a03119e-1282-4fc9-8759-e3a2949615fa">
 
-`await setDoc(userRef, {
 
-  ...data,
-  visionApiResults: visionApiResults,
-  gotVisionApiResults: true,
-  imageLables: imageLables,
-  textAnnotations: textAnnotations,
+## Updating Data:
 
-}, { merge: true });
-`
+Data is updated in Firestore when new Vision API results are fetched or when labels are processed. In the processLables function, the labels detected by the Vision API are updated in the image metadata.
+
+* **Fetching Existing Data**: The function queries the imageMetadata collection where the userId matches the current user's ID.
+* **Updating the Document**: For each document, the labels are updated in Firestore with the new imageLables using setDoc with `{ merge: true }.`
+
+<img width="686" alt="Screenshot 2024-12-02 at 9 00 24 PM" src="https://github.com/user-attachments/assets/d66e85b2-5ddb-4bb2-947a-fbfe16fb8837">
+
+
+## Queries Performed in the App:
+
+The app performs the following queries:
+
+### Fetching Image Metadata by User:
+
+* **Query:** `query(collection(db, "imageMetadata"), where("userId", "==", userData.id))`
+* **Purpose**: Fetch image metadata for the specific user by filtering on userId.
+* **Usage**: This is done in the processLables function to process and update labels for images uploaded by the user.
+
+### Checking Vision API Results:
+
+* Condition: Before sending an image to the Vision API, the app checks if gotVisionApiResults is true for that image, ensuring that Vision API results are not fetched again for images that already have results stored.
+
+<img width="677" alt="Screenshot 2024-12-02 at 9 02 18 PM" src="https://github.com/user-attachments/assets/15ff4cff-6254-4845-b6f5-5731d4ebfa2a">
+
+
