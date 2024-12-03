@@ -1,4 +1,13 @@
 
+## Change in output after adding a new photo to the facebook account
+
+
+<img width="1050" alt="Screenshot 2024-12-03 at 2 41 15 AM" src="https://github.com/user-attachments/assets/13b415c5-4421-497c-9519-a38a11b1bff4">
+<img width="1053" alt="Screenshot 2024-12-03 at 2 41 01 AM" src="https://github.com/user-attachments/assets/f38a18dc-3996-4ae5-b66b-1c290790d33c">
+
+
+
+
 ## Firebase storage
 
 <img width="1437" alt="Screenshot 2024-12-02 at 2 23 22 PM" src="https://github.com/user-attachments/assets/8ddd7fbe-6f46-4ed5-8c93-615635d1a3c1">
