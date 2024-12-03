@@ -57,43 +57,8 @@ A structured object with the following key components:
 
 **Example Processed Output:**
 
+<img width="676" alt="Screenshot 2024-12-02 at 7 20 34 PM" src="https://github.com/user-attachments/assets/46eb98b7-4b1e-4cc2-8321-4f591262296c">
 
-
-`{`
-  `"textAnnotations": ["Best day ever!", "Vacation"],`
-  `"faceAnnotations": [`
-    `{`
-
-      `"joyLikelihood": "VERY_LIKELY",`
-
-      `"sorrowLikelihood": "UNLIKELY",`
-
-      `"angerLikelihood": "UNLIKELY",`
-
-      `"surpriseLikelihood": "POSSIBLE",`
-
-      `"blurredLikelihood": "UNLIKELY",`
-
-      `"headwearLikelihood": "UNKNOWN"`
-
-    `}`
-  `],`
-
-  `"labelAnnotations": ["beach", "sunlight", "group of people"],`
-  `"safeSearchAnnotation": {`
-
-    `"adult": "VERY_UNLIKELY",`
-
-    `"spoof": "UNLIKELY",`
-
-    `"medical": "UNLIKELY",`
-
-    `"violence": "VERY_UNLIKELY",`
-
-    `"racy": "VERY_UNLIKELY"`
-
-  `}`
-`}`
 
 
 # JsonData(data)
