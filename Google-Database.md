@@ -32,4 +32,22 @@ In our app, we are using Google Firestore as the database to store image metadat
 <img width="1285" alt="Screenshot 2024-12-02 at 8 55 26 PM" src="https://github.com/user-attachments/assets/0af716d0-4bf6-4b9c-88c8-c1c4cca3d3c4">
 
 
+# Part 2: Adding, Updating, and Removing Data
 
+## Adding Data:
+
+In your app, data is added when Vision API results are fetched and stored in Firestore. This happens when the getAndSaveVisionApiResults function is executed.
+
+*** Querying Image Metadata**: The function first retrieves metadata of all images, processes each one, and then sends requests to the Vision API to fetch labels, text annotations, etc.
+
+* **Saving Results in Firestore**: After the Vision API results are retrieved, the data is stored in Firestore by using the setDoc function. This function saves or updates the document with the fetched Vision API results, labels, and other metadata. The merge: true option ensures that only the new data is merged with the existing document, without overwriting the entire document.
+
+
+`await setDoc(userRef, {
+  ...data,
+  visionApiResults: visionApiResults,
+  gotVisionApiResults: true,
+  imageLables: imageLables,
+  textAnnotations: textAnnotations,
+}, { merge: true });
+`
