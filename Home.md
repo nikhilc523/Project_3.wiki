@@ -74,7 +74,22 @@ Find your photos effortlessly using voice commands! Instead of typing, simply sp
 <img width="1440" alt="Screenshot 2024-12-04 at 1 31 23 PM" src="https://github.com/user-attachments/assets/29e06cd5-3d56-4a4a-9502-6d9f4d77ba57">
 
 
+
 With just a few words, you’ll see your amazing photo with the racing car displayed instantly. It's fast, fun, and hands-free!
 
 
+
 <img width="1440" alt="Screenshot 2024-12-04 at 1 32 19 PM" src="https://github.com/user-attachments/assets/807ef891-09fa-437d-a863-047cef284f1d">
+
+
+## Witty Text Generation
+
+Turn your photos into a fun experience! Using the extracted text labels from each image, we leverage the power of the OpenAI API to generate clever and witty captions. Let your photos tell a story with humor and creativity, all crafted just for you.
+
+<img width="1434" alt="Screenshot 2024-12-04 at 1 32 39 PM" src="https://github.com/user-attachments/assets/9a465f8c-a06a-46d0-84d2-204306d3e64a">
+
+<img width="1440" alt="Screenshot 2024-12-04 at 1 32 54 PM" src="https://github.com/user-attachments/assets/ac0c1ddf-5fb9-4f75-b4a6-e82799161c94">
+
+
+
+
