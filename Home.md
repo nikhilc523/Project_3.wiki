@@ -28,3 +28,11 @@ Users can perform search queries such as "photos of myself playing with guitar i
 Using the OpenAI API, we generate witty text based on the Vision API metadata. The process begins by calling extractImportantData to process the raw data, and then constructs a detailed GPT prompt to ensure high-quality generated messages. The system also includes user instructions to ignore non-meaningful text or data anomalies.
 
 Example Output Message: "Looks like the sun isn't the only thing shining today! Your friends bring the warmth and the laughs. Cheers to making memories that sparkle brighter than the beach waves!"
+
+# Tech Stack
+
+* ### **Frontend**: HTML, CSS, Javascript, React.js
+* ### **Backend**: Node.js
+* ### **Database**: Google Firestore
+* ### **API's**: Google Gemini API, OpenAI API, Google Vision API, Google Cloud Speech-to-Text API
+* ### **Deployment**: Google Cloud App Engine
