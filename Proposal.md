@@ -1,5 +1,13 @@
 Welcome to the Project_3 wiki!
 
+## Group Members
+
+* Nikhil Chowdary Nettem
+* Kushal Reddy Reddipalli
+* Akhila Vunyala
+
+
+
 # FotoNest:
 
 The FotoNest is designed to help users manage and search through their photos efficiently. By using  modern technologies like NLP, Google Vision API, Google Gemini API, Open AI and Google Cloud Firestore, the system automatically categorizes, processes, generate witty texts  and retrieves photos based on natural language queries, making it more user-friendly and intuitive than conventional photo management applications.
