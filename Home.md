@@ -58,6 +58,14 @@ With hundreds of photos from your Facebook profile, you can easily filter them b
 
 <img width="1438" alt="Screenshot 2024-12-04 at 1 29 44 PM" src="https://github.com/user-attachments/assets/4588e46d-f77e-46a7-b09b-c8f6b4a8f0c6">
 
+## Search Functionality
+
+Easily find specific photos with our powerful search feature. Simply type a phrase like "**Me playing a guitar**," and our system takes care of the rest. Your search query is processed using the Google Gemini API for advanced NLP, which identifies relevant labels from the database. Based on these labels, we retrieve and display the exact photos you’re looking for, making your photo exploration seamless and intuitive.
+
+<img width="1440" alt="Screenshot 2024-12-04 at 1 30 07 PM" src="https://github.com/user-attachments/assets/13808b83-6ccb-4c22-ac3c-d054a06a2dca">
+
+<img width="1440" alt="Screenshot 2024-12-04 at 1 30 23 PM" src="https://github.com/user-attachments/assets/bb85f7f5-d4df-4217-bbee-a0ee54d4aa9d">
+
 
 
 
