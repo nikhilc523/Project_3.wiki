@@ -29,10 +29,10 @@ Using the OpenAI API, we generate witty text based on the Vision API metadata. T
 
 Example Output Message: "Looks like the sun isn't the only thing shining today! Your friends bring the warmth and the laughs. Cheers to making memories that sparkle brighter than the beach waves!"
 
-# Tech Stack
+## Tech Stack
 
-* ### **Frontend**: HTML, CSS, Javascript, React.js
-* ### **Backend**: Node.js
-* ### **Database**: Google Firestore
-* ### **API's**: Google Gemini API, OpenAI API, Google Vision API, Google Cloud Speech-to-Text API
-* ### **Deployment**: Google Cloud App Engine
+* **Frontend**: HTML, CSS, Javascript, React.js
+* **Backend**: Node.js
+* **Database**: Google Firestore
+* **API's**: Google Gemini API, OpenAI API, Google Vision API, Google Cloud Speech-to-Text API
+* **Deployment**: Google Cloud App Engine
