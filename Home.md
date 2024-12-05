@@ -36,3 +36,28 @@ Example Output Message: "Looks like the sun isn't the only thing shining today! 
 * **Database**: Google Firestore
 * **API's**: Google Gemini API, OpenAI API, Google Vision API, Google Cloud Speech-to-Text API
 * **Deployment**: Google Cloud App Engine
+
+
+## Signup Page
+
+Simplify your signup process by logging in with your Facebook credentials. No need to create a separate account—just a few clicks, and you're ready to access all our features seamlessly.
+
+<img width="1440" alt="Screenshot 2024-12-04 at 1 28 27 PM" src="https://github.com/user-attachments/assets/02353551-c3dd-43fb-b8af-5fb9a276bc8f">
+
+## Dashboard
+
+Your dashboard showcases all the photos you've posted on your Facebook profile. We retrieve these images and display them in an organized layout, tailored to the frame size. Additionally, you’ll notice scrolling labels generated using the Google Vision API, providing insightful tags for your photos.
+
+<img width="1440" alt="Screenshot 2024-12-04 at 1 28 45 PM" src="https://github.com/user-attachments/assets/71f14d93-aa39-46c9-8980-71307dcf6ab6">
+
+<img width="1439" alt="Screenshot 2024-12-04 at 1 29 02 PM" src="https://github.com/user-attachments/assets/c2f185d0-3a71-4468-b2c3-1d61d4e4de5c">
+
+## Filter photos
+
+With hundreds of photos from your Facebook profile, you can easily filter them based on tags. For example, if you want to view only the photos where you're playing billiards, simply apply the relevant tag, and we'll display just those moments. You can remove the filter anytime to return to your full dashboard and explore all your photos as usual.
+
+<img width="1438" alt="Screenshot 2024-12-04 at 1 29 44 PM" src="https://github.com/user-attachments/assets/4588e46d-f77e-46a7-b09b-c8f6b4a8f0c6">
+
+
+
+
